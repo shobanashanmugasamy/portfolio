@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Shobana Shanmugasamy — Portfolio Site
 
 Static site. No build step, no dependencies. Two files:
@@ -46,3 +47,7 @@ If you buy a domain (e.g. from Namecheap, ~$12/yr, or Google Domains successor S
    - `A` records for the apex domain pointing to GitHub's IPs: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
    - `CNAME` record for `www` pointing to `<your-username>.github.io`
 3. Back in repo Settings → Pages, enter the custom domain and enable "Enforce HTTPS" once it verifies (can take a few hours).
+=======
+# portfolio
+Public Journalism Portfolio
+>>>>>>> 5330d230c70f2ced1122c1f3be7191391e037b2b
