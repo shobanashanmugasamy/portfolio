@@ -3,658 +3,386 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Shobana Shanmugasamy — Journalist</title>
-<meta name="description" content="Journalist reporting on public health, environment, policy, and community. Master of Journalism candidate at UBC. Bylines at North Shore News, The Ubyssey, and Medium.">
+
+<meta name="description" content="Shobana Shanmugasamy is a journalist and Master of Journalism candidate at the University of British Columbia reporting on communities, public institutions, health, environment, and policy.">
+
+<meta name="author" content="Shobana Shanmugasamy">
+
 <meta property="og:title" content="Shobana Shanmugasamy — Journalist">
-<meta property="og:description" content="Reporting on public health, environment, policy, and community. Master of Journalism candidate at UBC, Vancouver.">
+<meta property="og:description" content="Journalist reporting on communities, public institutions, health, environment, and policy.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%23111111'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Georgia,serif' fill='%23E8401C' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%23111111'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Georgia' fill='%23C41E3A' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; font-size: 16px; }
 
-:root {
-  --white:   #FFFFFF;
-  --ink:     #111111;
-  --accent:  #E8401C;
-  --offwhite:#F5F5F3;
-  --grey:    #9A9A96;
-  --border:  #E4E4E0;
-  --max:     760px;
-}
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
-body {
-  font-family: 'Inter', sans-serif;
-  background: var(--white);
-  color: var(--ink);
-  line-height: 1.65;
-  -webkit-font-smoothing: antialiased;
-}
 
-/* ── Utilities ── */
-.wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
-.label {
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--accent);
-}
-.divider { border: none; border-top: 1px solid var(--border); margin: 0; }
+<link rel="stylesheet" href="assets/css/style.css">
 
-/* ── Nav ── */
-nav {
-  position: sticky;
-  top: 0;
-  background: rgba(255,255,255,0.95);
-  backdrop-filter: blur(8px);
-  border-bottom: 1px solid var(--border);
-  z-index: 100;
-  padding: 14px 0;
-}
-.nav-inner {
-  max-width: var(--max);
-  margin: 0 auto;
-  padding: 0 24px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-.nav-name {
-  font-family: 'Playfair Display', serif;
-  font-size: 17px;
-  font-weight: 700;
-  color: var(--ink);
-  text-decoration: none;
-}
-.nav-links {
-  display: flex;
-  gap: 28px;
-  list-style: none;
-}
-.nav-links a {
-  font-size: 13px;
-  font-weight: 500;
-  color: var(--grey);
-  text-decoration: none;
-  transition: color 0.15s;
-}
-.nav-links a:hover { color: var(--ink); }
-
-/* ── Hero ── */
-.hero {
-  padding: 80px 0 72px;
-  border-bottom: 1px solid var(--border);
-}
-.hero-name {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(2.4rem, 6vw, 3.6rem);
-  font-weight: 700;
-  line-height: 1.1;
-  letter-spacing: -0.01em;
-  margin-bottom: 16px;
-}
-.hero-desc {
-  font-size: 17px;
-  color: var(--grey);
-  max-width: 560px;
-  line-height: 1.7;
-  margin-bottom: 28px;
-}
-.hero-meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 20px;
-  font-size: 13px;
-  color: var(--grey);
-}
-.hero-meta a { color: var(--grey); text-decoration: none; }
-.hero-meta a:hover { color: var(--accent); }
-.hero-meta .sep { color: var(--border); }
-
-/* ── Section ── */
-section { padding: 64px 0; border-bottom: 1px solid var(--border); }
-section:last-of-type { border-bottom: none; }
-
-.sec-header { margin-bottom: 36px; }
-.sec-title {
-  font-family: 'Playfair Display', serif;
-  font-size: 1.6rem;
-  font-weight: 700;
-  margin-top: 6px;
-  line-height: 1.2;
-}
-
-/* ── Featured clips ── */
-.featured-list { display: flex; flex-direction: column; gap: 1px; background: var(--border); border: 1px solid var(--border); }
-.featured-card {
-  background: var(--white);
-  padding: 28px;
-  transition: background 0.15s;
-  text-decoration: none;
-  color: inherit;
-  display: block;
-}
-.featured-card:hover { background: var(--offwhite); }
-.card-meta {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 10px;
-}
-.card-date { font-size: 12px; color: var(--grey); }
-.card-title {
-  font-family: 'Playfair Display', serif;
-  font-size: 1.25rem;
-  font-weight: 700;
-  line-height: 1.3;
-  margin-bottom: 10px;
-  color: var(--ink);
-}
-.card-desc { font-size: 14px; color: var(--grey); line-height: 1.6; margin-bottom: 12px; }
-.card-tags { display: flex; flex-wrap: wrap; gap: 6px; }
-.tag {
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 0.04em;
-  color: var(--grey);
-  background: var(--offwhite);
-  border: 1px solid var(--border);
-  padding: 3px 10px;
-  border-radius: 2px;
-}
-
-/* ── All work ── */
-.work-filters {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 28px;
-}
-.filter-btn {
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  padding: 6px 14px;
-  border: 1px solid var(--border);
-  background: var(--white);
-  color: var(--grey);
-  cursor: pointer;
-  border-radius: 2px;
-  transition: all 0.15s;
-}
-.filter-btn:hover, .filter-btn.active {
-  background: var(--ink);
-  color: var(--white);
-  border-color: var(--ink);
-}
-.work-list { display: flex; flex-direction: column; }
-.work-item {
-  display: flex;
-  align-items: baseline;
-  gap: 16px;
-  padding: 16px 0;
-  border-bottom: 1px solid var(--border);
-  text-decoration: none;
-  color: inherit;
-  transition: opacity 0.15s;
-}
-.work-item:last-child { border-bottom: none; }
-.work-item:hover .work-title { color: var(--accent); }
-.work-outlet { min-width: 120px; flex-shrink: 0; }
-.work-title {
-  font-size: 15px;
-  font-weight: 500;
-  line-height: 1.4;
-  transition: color 0.15s;
-  flex: 1;
-}
-.work-date { font-size: 12px; color: var(--grey); white-space: nowrap; flex-shrink: 0; }
-.work-item.hidden { display: none; }
-
-/* ── About ── */
-.about-body {
-  font-size: 16px;
-  line-height: 1.8;
-  color: var(--ink);
-  max-width: 620px;
-}
-.about-body p { margin-bottom: 20px; }
-.about-body p:last-child { margin-bottom: 0; }
-
-.fact-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1px;
-  background: var(--border);
-  border: 1px solid var(--border);
-  margin-top: 40px;
-}
-.fact-cell {
-  background: var(--white);
-  padding: 20px;
-}
-.fact-key {
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--grey);
-  margin-bottom: 6px;
-}
-.fact-val { font-size: 14px; font-weight: 500; color: var(--ink); line-height: 1.5; }
-
-/* ── Background ── */
-.bg-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  gap: 32px;
-  margin-top: 8px;
-}
-.bg-col h4 {
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--grey);
-  margin-bottom: 12px;
-  padding-bottom: 8px;
-  border-bottom: 1px solid var(--border);
-}
-.bg-col ul { list-style: none; padding: 0; }
-.bg-col ul li {
-  font-size: 13.5px;
-  color: var(--ink);
-  padding: 5px 0;
-  border-bottom: 1px solid var(--border);
-  line-height: 1.4;
-}
-.bg-col ul li:last-child { border-bottom: none; }
-
-/* ── Resume ── */
-.resume-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
-  margin-top: 8px;
-}
-.resume-card {
-  border: 1.5px solid var(--border);
-  padding: 24px;
-  text-decoration: none;
-  color: inherit;
-  display: block;
-  transition: border-color 0.15s;
-}
-.resume-card:hover { border-color: var(--ink); }
-.resume-card .r-label { margin-bottom: 8px; }
-.resume-card h3 { font-size: 16px; font-weight: 600; margin-bottom: 6px; }
-.resume-card p { font-size: 13px; color: var(--grey); margin-bottom: 16px; }
-.resume-card .r-btn {
-  display: inline-block;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--ink);
-  border-bottom: 1.5px solid var(--ink);
-  padding-bottom: 1px;
-}
-
-/* ── Contact ── */
-.contact-list { display: flex; flex-direction: column; gap: 1px; background: var(--border); border: 1px solid var(--border); margin-top: 8px; }
-.contact-row {
-  background: var(--white);
-  padding: 18px 24px;
-  display: flex;
-  align-items: center;
-  gap: 20px;
-}
-.contact-row .c-label { min-width: 90px; }
-.contact-row a { font-size: 15px; font-weight: 500; color: var(--ink); text-decoration: none; }
-.contact-row a:hover { color: var(--accent); }
-
-/* ── Footer ── */
-footer {
-  padding: 40px 0;
-  border-top: 1px solid var(--border);
-  text-align: center;
-  font-size: 13px;
-  color: var(--grey);
-}
-
-/* ── Responsive ── */
-@media (max-width: 640px) {
-  .bg-grid { grid-template-columns: 1fr; }
-  .fact-grid { grid-template-columns: 1fr; }
-  .resume-grid { grid-template-columns: 1fr; }
-  .work-item { flex-wrap: wrap; gap: 4px; }
-  .work-outlet { min-width: auto; }
-  nav .nav-links { display: none; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  * { transition: none !important; scroll-behavior: auto !important; }
-}
-a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-</style>
 </head>
+
+
 <body>
 
-<!-- NAV -->
-<nav>
-  <div class="nav-inner">
-    <a href="#" class="nav-name">Shobana Shanmugasamy</a>
-    <ul class="nav-links">
-      <li><a href="#work">Work</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#background">Background</a></li>
-      <li><a href="#resume">Résumé</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
+
+<header class="site-header">
+
+<nav class="navigation">
+
+<a class="brand" href="#">
+Shobana Shanmugasamy
+</a>
+
+
+<div class="nav-links">
+
+<a href="#work">Work</a>
+<a href="#about">About</a>
+<a href="#resume">Resume</a>
+<a href="#contact">Contact</a>
+
+</div>
+
 </nav>
 
-<!-- HERO -->
-<div class="wrap">
-  <div class="hero">
-    <h1 class="hero-name">Shobana<br>Shanmugasamy</h1>
-    <p class="hero-desc">Journalist reporting on public health, environment, policy, and community. Master of Journalism candidate at UBC. Based in Vancouver, BC.</p>
-    <div class="hero-meta">
-      <a href="mailto:shobanas@student.ubc.ca">shobanas@student.ubc.ca</a>
-      <span class="sep">·</span>
-      <a href="https://linkedin.com/in/shobana-journalist" target="_blank">LinkedIn</a>
-      <span class="sep">·</span>
-      <a href="https://ubyssey.ca/authors/shobana-shanmugasamy/articles/#results" target="_blank">The Ubyssey</a>
-      <span class="sep">·</span>
-      <a href="https://medium.com/@shobanawillshine" target="_blank">Medium</a>
-      <span class="sep">·</span>
-      <span>Permanent Resident of Canada</span>
-    </div>
-  </div>
+</header>
+
+
+
+<main>
+
+
+<section class="hero container">
+
+<p class="eyebrow">
+Journalist | Vancouver, British Columbia
+</p>
+
+
+<h1>
+Shobana<br>
+Shanmugasamy
+</h1>
+
+
+<p class="intro">
+
+Master of Journalism candidate at the University of British Columbia.
+
+Reporting on communities, public institutions, and the people affected by policy decisions.
+
+</p>
+
+
+<div class="social-links">
+
+<a href="mailto:shobanas@student.ubc.ca">
+Email
+</a>
+
+
+<a href="https://linkedin.com/in/shobana-journalist" target="_blank">
+LinkedIn
+</a>
+
+
+<a href="resume.html">
+Resume
+</a>
+
 </div>
 
-<hr class="divider">
 
-<!-- FEATURED WORK -->
-<div class="wrap">
-  <section id="work">
-    <div class="sec-header">
-      <p class="label">Featured</p>
-      <h2 class="sec-title">Selected Reporting</h2>
-    </div>
+</section>
 
-    <div class="featured-list">
-      <a class="featured-card" href="https://medium.com/@shobanawillshine/may-19-b-c-family-doctors-day-reforms-and-initiatives-bring-hope-but-challenges-remain-4065675e4b64" target="_blank">
-        <div class="card-meta">
-          <span class="label">Medium</span>
-          <span class="card-date">May 2025</span>
-        </div>
-        <div class="card-title">B.C. Family Doctors Day: Reforms and Initiatives Bring Hope, But Challenges Remain</div>
-        <p class="card-desc">A solutions-journalism investigation into B.C.'s primary care crisis, centring equity gaps for immigrant physicians and underserved communities. Built on seven interviews across government, academia, and frontline medicine — including the then-President of BC Family Doctors.</p>
-        <div class="card-tags">
-          <span class="tag">Health equity</span>
-          <span class="tag">Policy</span>
-          <span class="tag">Solutions journalism</span>
-          <span class="tag">7 interviews</span>
-        </div>
-      </a>
 
-      <a class="featured-card" href="https://www.nsnews.com/local-news/north-vancouver-woman-earns-award-for-her-courage-advocating-for-people-with-disabilites-10769264" target="_blank">
-        <div class="card-meta">
-          <span class="label">North Shore News</span>
-          <span class="card-date">Summer 2025</span>
-        </div>
-        <div class="card-title">North Vancouver Woman Earns Award for Her Courage Advocating for People With Disabilities</div>
-        <p class="card-desc">A profile of accessibility advocate Louisa Bridgman, winner of the 2025 Courage to Come Back Award. Built on trust with a vulnerable source to show the person behind the headline and interrogate systemic infrastructure failures affecting people with accessibility challenges.</p>
-        <div class="card-tags">
-          <span class="tag">Disability advocacy</span>
-          <span class="tag">Community</span>
-          <span class="tag">Social justice</span>
-        </div>
-      </a>
 
-      <a class="featured-card" href="https://medium.com/@shobanawillshine/vancouver-faces-push-back-on-accelerated-stanley-park-tree-removal-2fd17026eee7" target="_blank">
-        <div class="card-meta">
-          <span class="label">Medium</span>
-          <span class="card-date">2025</span>
-        </div>
-        <div class="card-title">Vancouver Faces Pushback on Accelerated Stanley Park Tree Removal</div>
-        <p class="card-desc">On-the-ground reporting on the Stanley Park tree removal controversy. Interviewed the Vancouver Park Board Commissioner, two professors, and two independent environmentalists. Original field photography from the site.</p>
-        <div class="card-tags">
-          <span class="tag">Environment</span>
-          <span class="tag">Accountability</span>
-          <span class="tag">Urban policy</span>
-          <span class="tag">6 interviews</span>
-        </div>
-      </a>
-    </div>
 
-    <!-- ALL WORK -->
-    <div class="sec-header" style="margin-top:56px;">
-      <p class="label">All Work</p>
-      <h2 class="sec-title">Published Articles</h2>
-    </div>
 
-    <div class="work-filters">
-      <button class="filter-btn active" data-filter="all">All</button>
-      <button class="filter-btn" data-filter="North Shore News">North Shore News</button>
-      <button class="filter-btn" data-filter="The Ubyssey">The Ubyssey</button>
-      <button class="filter-btn" data-filter="Medium">Medium</button>
-    </div>
+<section id="work" class="section container">
 
-    <div class="work-list" id="work-list"></div>
-  </section>
+
+<div class="section-heading">
+
+<p class="eyebrow">
+Selected Reporting
+</p>
+
+<h2>
+Featured Work
+</h2>
+
 </div>
 
-<!-- ABOUT -->
-<hr class="divider">
-<div class="wrap">
-  <section id="about">
-    <div class="sec-header">
-      <p class="label">About</p>
-      <h2 class="sec-title">Who I Am</h2>
-    </div>
 
-    <div class="about-body">
-      <p>Born and raised in Chennai, Tamil Nadu, I came to journalism after a decade of civil service examination preparation that trained me to read policy not as text but as consequence — to ask who a regulation protects, who it leaves out, and where the gaps between two laws create the conditions for harm.</p>
-      <p>I arrived at UBC's Master of Journalism program in 2024 and have been reporting since — on the doctors that B.C. cannot retain, the park that Vancouver cannot stop cutting, the advocate whose story went beyond her headline. I report boots-on-the-ground, in person, every time.</p>
-      <p>I am interested in where institutions fail the people they claim to serve.</p>
-    </div>
+<div id="featured-grid" class="featured-grid">
 
-    <div class="fact-grid">
-      <div class="fact-cell">
-        <div class="fact-key">Education</div>
-        <div class="fact-val">Master of Journalism, UBC<br><span style="color:var(--grey);font-size:13px;">2024–2027 (expected)</span></div>
-      </div>
-      <div class="fact-cell">
-        <div class="fact-key">Languages</div>
-        <div class="fact-val">Tamil (native)<br>English (fluent, IELTS Band 8)</div>
-      </div>
-      <div class="fact-cell">
-        <div class="fact-key">Based In</div>
-        <div class="fact-val">Vancouver, BC<br><span style="color:var(--grey);font-size:13px;">Permanent Resident of Canada</span></div>
-      </div>
-      <div class="fact-cell">
-        <div class="fact-key">Recognition</div>
-        <div class="fact-val">Shared Bylines Scholarship 2025<br>Faculty of Arts Graduate Award 2024</div>
-      </div>
-      <div class="fact-cell">
-        <div class="fact-key">Interviews Conducted</div>
-        <div class="fact-val" style="font-size:1.6rem;font-family:'Playfair Display',serif;font-weight:700;color:var(--accent);">40+</div>
-      </div>
-      <div class="fact-cell">
-        <div class="fact-key">Published Articles</div>
-        <div class="fact-val" style="font-size:1.6rem;font-family:'Playfair Display',serif;font-weight:700;color:var(--accent);">16</div>
-      </div>
-    </div>
-  </section>
+<!-- Featured articles inserted by JavaScript -->
+
 </div>
 
-<!-- BACKGROUND -->
-<hr class="divider">
-<div class="wrap">
-  <section id="background">
-    <div class="sec-header">
-      <p class="label">Background</p>
-      <h2 class="sec-title">Knowledge & Training</h2>
-    </div>
 
-    <div style="font-size:15px;color:var(--grey);margin-bottom:32px;max-width:580px;line-height:1.7;">
-      A decade of civil service examination preparation across UPSC Civil Services, Combined Defence Services, Intelligence Bureau ACIO, and Tamil Nadu Public Service Commission built a multidisciplinary knowledge base that informs my reporting.
-    </div>
 
-    <div class="bg-grid">
-      <div class="bg-col">
-        <h4>India</h4>
-        <ul>
-          <li>Wildlife & Biodiversity Policy</li>
-          <li>Tribal Rights & Forest Governance</li>
-          <li>Public Health Systems</li>
-          <li>Environmental Law</li>
-          <li>Geography & Ecology</li>
-          <li>Polity & Governance</li>
-        </ul>
-      </div>
-      <div class="bg-col">
-        <h4>World</h4>
-        <ul>
-          <li>Geopolitics & International Relations</li>
-          <li>Environmental Ethics</li>
-          <li>Social Justice</li>
-          <li>Climate Change</li>
-          <li>Biodiversity Conservation</li>
-          <li>International Wildlife Trade</li>
-        </ul>
-      </div>
-      <div class="bg-col">
-        <h4>Research Methods</h4>
-        <ul>
-          <li>Sociological Research Methods</li>
-          <li>Policy Analysis</li>
-          <li>Qualitative Research</li>
-          <li>Document Analysis</li>
-          <li>Fact-Checking & Verification</li>
-        </ul>
-      </div>
-    </div>
+<div class="section-heading archive-heading">
 
-    <div style="margin-top:40px;">
-      <h4 style="font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--grey);margin-bottom:16px;padding-bottom:8px;border-bottom:1px solid var(--border);">Year 2 Coursework (2026–2027)</h4>
-      <div style="display:flex;flex-wrap:wrap;gap:8px;">
-        <span class="tag">Visual Journalism</span>
-        <span class="tag">Feature Writing</span>
-        <span class="tag">Principles of Investigative Journalism</span>
-        <span class="tag">Resource Governance & Environment and Human Security</span>
-        <span class="tag">Asia Diplomacy and International Relations</span>
-      </div>
-    </div>
-  </section>
+<p class="eyebrow">
+Published Work
+</p>
+
+<h2>
+Articles & Stories
+</h2>
+
 </div>
 
-<!-- RESUME -->
-<hr class="divider">
-<div class="wrap">
-  <section id="resume">
-    <div class="sec-header">
-      <p class="label">Résumé</p>
-      <h2 class="sec-title">Download</h2>
-    </div>
-    <div class="resume-grid" style="grid-template-columns: 1fr;">
-      <a class="resume-card" href="resume.html" target="_blank">
-        <p class="label r-label">Policy & Investigative</p>
-        <h3>Full Résumé</h3>
-        <p>Investigative and policy reporting background, education, and skills.</p>
-        <span class="r-btn">Open Résumé →</span>
-      </a>
-    </div>
-  </section>
+
+<div id="article-list" class="article-list">
+
+<!-- Article archive inserted by JavaScript -->
+
 </div>
 
-<!-- CONTACT -->
-<hr class="divider">
-<div class="wrap">
-  <section id="contact">
-    <div class="sec-header">
-      <p class="label">Contact</p>
-      <h2 class="sec-title">Get in Touch</h2>
-    </div>
-    <div class="contact-list">
-      <div class="contact-row">
-        <span class="label c-label">Email</span>
-        <a href="mailto:shobanas@student.ubc.ca">shobanas@student.ubc.ca</a>
-      </div>
-      <div class="contact-row">
-        <span class="label c-label">LinkedIn</span>
-        <a href="https://linkedin.com/in/shobana-journalist" target="_blank">linkedin.com/in/shobana-journalist</a>
-      </div>
-      <div class="contact-row">
-        <span class="label c-label">Phone</span>
-        <a href="tel:2368635096">236-863-5096</a>
-      </div>
-      <div class="contact-row">
-        <span class="label c-label">The Ubyssey</span>
-        <a href="https://ubyssey.ca/authors/shobana-shanmugasamy/articles/#results" target="_blank">ubyssey.ca/authors/shobana-shanmugasamy</a>
-      </div>
-      <div class="contact-row">
-        <span class="label c-label">Medium</span>
-        <a href="https://medium.com/@shobanawillshine" target="_blank">medium.com/@shobanawillshine</a>
-      </div>
-    </div>
-  </section>
+
+</section>
+
+
+
+
+
+
+<section class="section container">
+
+
+<div class="section-heading">
+
+<p class="eyebrow">
+Focus Areas
+</p>
+
+<h2>
+Reporting Interests
+</h2>
+
 </div>
+
+
+
+<div class="interest-grid">
+
+
+<div>
+<h3>
+Public Institutions
+</h3>
+<p>
+Understanding how decisions made by organizations affect communities.
+</p>
+</div>
+
+
+
+<div>
+<h3>
+Health Systems
+</h3>
+<p>
+Exploring access, equity, and public health challenges.
+</p>
+</div>
+
+
+
+<div>
+<h3>
+Environment
+</h3>
+<p>
+Reporting on environmental issues and community responses.
+</p>
+</div>
+
+
+
+<div>
+<h3>
+Community Stories
+</h3>
+<p>
+Human-centered reporting that brings overlooked voices forward.
+</p>
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section id="about" class="section container">
+
+
+<div class="section-heading">
+
+<p class="eyebrow">
+About
+</p>
+
+<h2>
+Journalist Profile
+</h2>
+
+</div>
+
+
+
+<div class="about-content">
+
+
+<p>
+Shobana Shanmugasamy is a Master of Journalism candidate at the University of British Columbia.
+</p>
+
+
+<p>
+Her reporting explores the relationship between institutions, public systems, and the communities they serve.
+</p>
+
+
+<p>
+With a background in policy research and journalism training, she approaches stories through research, interviews, and field reporting.
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section id="resume" class="section container">
+
+
+<div class="section-heading">
+
+<p class="eyebrow">
+Professional Information
+</p>
+
+<h2>
+Resume
+</h2>
+
+</div>
+
+
+<a class="button" href="resume.html">
+View Resume
+</a>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section id="contact" class="section container">
+
+
+<div class="section-heading">
+
+<p class="eyebrow">
+Connect
+</p>
+
+<h2>
+Contact & Publications
+</h2>
+
+</div>
+
+
+
+<div class="publication-links">
+
+
+<a href="https://www.nsnews.com" target="_blank">
+North Shore News
+</a>
+
+
+<a href="https://ubyssey.ca/authors/shobana-shanmugasamy/articles/#results" target="_blank">
+The Ubyssey
+</a>
+
+
+<a href="https://medium.com/@shobanawillshine" target="_blank">
+Medium
+</a>
+
+
+<a href="https://linkedin.com/in/shobana-journalist" target="_blank">
+LinkedIn
+</a>
+
+
+<a href="mailto:shobanas@student.ubc.ca">
+Email
+</a>
+
+
+</div>
+
+
+</section>
+
+
+
+</main>
+
+
+
+
+
 
 <footer>
-  <div class="wrap">
-    © 2026 Shobana Shanmugasamy · Vancouver, BC · Permanent Resident of Canada
-  </div>
+
+<p>
+© 2026 Shobana Shanmugasamy · Vancouver, BC
+</p>
+
 </footer>
 
-<script>
-const articles = [
-  { outlet: "Medium", title: "B.C. Family Doctors Day: Reforms and Initiatives Bring Hope, But Challenges Remain", date: "May 2025", url: "https://medium.com/@shobanawillshine/may-19-b-c-family-doctors-day-reforms-and-initiatives-bring-hope-but-challenges-remain-4065675e4b64" },
-  { outlet: "Medium", title: "Vancouver Faces Pushback on Accelerated Stanley Park Tree Removal", date: "2025", url: "https://medium.com/@shobanawillshine/vancouver-faces-push-back-on-accelerated-stanley-park-tree-removal-2fd17026eee7" },
-  { outlet: "North Shore News", title: "North Vancouver Woman Earns Award for Her Courage Advocating for People With Disabilities", date: "Summer 2025", url: "https://www.nsnews.com/local-news/north-vancouver-woman-earns-award-for-her-courage-advocating-for-people-with-disabilites-10769264" },
-  { outlet: "North Shore News", title: "North Vancouver's Belle Isle Park Gets a Major Upgrade", date: "Summer 2025", url: "https://www.nsnews.com/in-the-community/north-vancouvers-belle-isle-park-gets-a-major-upgrade-10877139" },
-  { outlet: "North Shore News", title: "North Vancouver Student's Cancer Detection App Finalist in Apple Developer Challenge", date: "Summer 2025", url: "https://www.nsnews.com/local-news/north-vancouver-students-cancer-detection-app-asasfagfasf-finalist-in-apple-developer-challenge-10885954" },
-  { outlet: "North Shore News", title: "North Vancouver Camp Aims to Help Girls Break Into the Engineering World", date: "Summer 2025", url: "https://www.nsnews.com/in-the-community/north-vancouver-camp-aims-to-help-girls-break-into-the-engineering-world-10727412" },
-  { outlet: "North Shore News", title: "North Van's Griffin Art Projects Celebrates 10 Years of Championing Local Arts Scene", date: "Summer 2025", url: "https://www.nsnews.com/local-arts/north-vans-griffin-art-projects-celebrates-10-years-of-championing-local-arts-scene-10818379" },
-  { outlet: "North Shore News", title: "Literary Conference Coming to North Vancouver Brings Authors and Publishers Together", date: "Summer 2025", url: "https://www.nsnews.com/local-arts/literary-conference-coming-to-north-vancouver-brings-authors-and-publishers-together-10693579" },
-  { outlet: "North Shore News", title: "This One-Stop Provides North Shore Seniors With All the Information They Need", date: "Summer 2025", url: "https://www.nsnews.com/in-the-community/this-one-stop-provides-north-shore-seniors-with-all-the-information-they-need-10741459" },
-  { outlet: "North Shore News", title: "West Vancouver Robotics Program Scores Well at World Championship", date: "Summer 2025", url: "https://www.nsnews.com/local-news/west-vancouver-robotics-program-scores-well-at-world-championship-11163094" },
-  { outlet: "North Shore News", title: "Public Art Pieces Add Whimsy to New North Vancouver Community Centre", date: "Summer 2025", url: "https://www.nsnews.com/local-arts/public-art-pieces-add-whimsy-to-new-north-vancouver-community-centre-10829924" },
-  { outlet: "North Shore News", title: "North Vancouver Outdoor Movie Series Goes Sci-Fi This Year", date: "Summer 2025", url: "https://www.nsnews.com/local-arts/north-vancouver-outdoor-movie-series-goes-sci-fi-this-year-10831865" },
-  { outlet: "North Shore News", title: "Calling All Writers: Applications Open for North Shore Authors Collection", date: "Summer 2025", url: "https://www.nsnews.com/in-the-community/calling-all-writers-applications-open-for-north-shore-authors-collection-10791027" },
-  { outlet: "The Ubyssey", title: "Water, Together: Empowering Communities to Be Heroes in Their Water Stories", date: "2024–2025", url: "https://ubyssey.ca/research/water-together-documentary/" },
-  { outlet: "The Ubyssey", title: "Dr. Guangyu Wang Believes Forests Are for the People", date: "2024–2025", url: "https://ubyssey.ca/authors/shobana-shanmugasamy/articles/#results" },
-  { outlet: "The Ubyssey", title: "Eli Puterman Explores Avenues to Reduce Stress — Mentally and Physically", date: "2024–2025", url: "https://ubyssey.ca/authors/shobana-shanmugasamy/articles/#results" }
-];
 
-function renderWork(filter) {
-  const list = document.getElementById('work-list');
-  list.innerHTML = articles
-    .filter(a => filter === 'all' || a.outlet === filter)
-    .map(a => `
-      <a class="work-item" href="${a.url}" target="_blank">
-        <span class="work-outlet label">${a.outlet}</span>
-        <span class="work-title">${a.title}</span>
-        <span class="work-date">${a.date}</span>
-      </a>
-    `).join('');
-}
 
-renderWork('all');
 
-document.querySelectorAll('.filter-btn').forEach(btn => {
-  btn.addEventListener('click', () => {
-    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    renderWork(btn.dataset.filter);
-  });
-});
-</script>
+
+<script src="data/articles.js"></script>
+
+<script src="assets/js/main.js"></script>
+
+
 </body>
+
 </html>
