@@ -1,287 +1,619 @@
-/*
-=====================================================
- Shobana Shanmugasamy Portfolio
- Article Database
-
- Version 1 Editorial Portfolio
-
- Edit this file to add/remove/reorder stories.
-=====================================================
-*/
-
+/* ==========================================================
+   ARTICLES DATA
+   Portfolio of Shobana Shanmugasamy
+========================================================== */
 
 const articles = [
 
+    /* ======================================================
+       FEATURED REPORTING
+    ====================================================== */
 
+    {
+        id: 1,
 
-/* ===================================================
-   FEATURED REPORTING
-=================================================== */
+        slug: "bc-family-doctors-day",
 
+        featured: true,
 
+        publication: "Medium",
+
+        beat: "Health",
+
+        categories: ["Health", "Public Policy"],
+
+        title: "May 19: B.C. Family Doctors Day — Reforms and Initiatives Bring Hope, but Challenges Remain",
+
+        date: "2025-05-19",
+
+        image: "assets/images/doctors.jpg",
+
+        summary:
+            "A solutions journalism feature examining British Columbia's family doctor shortage through policy analysis, interviews, and healthcare reform.",
+
+        url: "https://medium.com/@shobanawillshine/may-19-b-c-family-doctors-day-reforms-and-initiatives-bring-hope-but-challenges-remain-4065675e4b64"
+    },
+
+    {
+        id: 2,
+
+        slug: "stanley-park-tree-removal",
+
+        featured: true,
+
+        publication: "The Ubyssey",
+
+        beat: "Environment",
+
+        categories: ["Environment & Wildlife"],
+
+        title: "Stanley Park Tree Removal: Balancing Conservation and Public Safety",
+
+        date: "2025-03-01",
+
+        image: "assets/images/stanley-park.jpg",
+
+        summary:
+            "Field reporting examining the Stanley Park tree removal debate through interviews with scientists, city officials, and residents.",
+
+        url: "https://medium.com/@shobanawillshine/vancouver-faces-push-back-on-accelerated-stanley-park-tree-removal-2fd17026eee7"
+    },
+
+    {
+        id: 3,
+
+        slug: "louisa-bridgman-accessibility",
+
+        featured: true,
+
+        publication: "North Shore News",
+
+        beat: "Communities",
+
+        categories: ["Communities", "Accessibility"],
+
+        title: "North Vancouver Woman Earns Award for Her Courage Advocating for People with Disabilities",
+
+        date: "2025-06-03",
+
+        image: "assets/images/disability.jpg",
+
+        summary:
+            "A profile of disability advocate Louisa Bridgman highlighting accessibility challenges and community advocacy.",
+
+        url: "https://www.nsnews.com/local-news/north-vancouver-woman-earns-award-for-her-courage-advocating-for-people-with-disabilites-10769264"
+    },
+
+    /* ======================================================
+       NORTH SHORE NEWS
+    ====================================================== */
+
+    {
+        id: 4,
+
+        slug: "belle-isle-park-upgrade",
+
+        featured: false,
+
+        publication: "North Shore News",
+
+        beat: "Communities",
+
+        categories: ["Communities"],
+
+        title: "North Vancouver's Belle Isle Park Gets a Major Upgrade",
+
+        date: "2025-06-20",
+
+        image: "",
+
+        summary: "",
+
+        url: "https://www.nsnews.com/in-the-community/north-vancouvers-belle-isle-park-gets-a-major-upgrade-10877139"
+    },
+
+    {
+        id: 5,
+
+        slug: "cancer-detection-app",
+
+        featured: false,
+
+        publication: "North Shore News",
+
+        beat: "Health",
+
+        categories: ["Health", "Technology"],
+
+        title: "North Vancouver Student's Cancer Detection App Finalist in Apple Developer Challenge",
+
+        date: "2025-06-24",
+
+        image: "",
+
+        summary: "",
+
+        url: "https://www.nsnews.com/local-news/north-vancouver-students-cancer-detection-app-asasfagfasf-finalist-in-apple-developer-challenge-10885954"
+    },
+
+    {
+        id: 6,
+
+        slug: "girls-engineering-camp",
+
+        featured: false,
+
+        publication: "North Shore News",
+
+        beat: "Education",
+
+        categories: ["Education"],
+
+        title: "North Vancouver Camp Aims to Help Girls Break into the Engineering World",
+
+        date: "2025-05-26",
+
+        image: "",
+
+        summary: "",
+
+        url: "https://www.nsnews.com/in-the-community/north-vancouver-camp-aims-to-help-girls-break-into-the-engineering-world-10727412"
+    },
+
+    {
+        id: 7,
+
+        slug: "griffin-art-projects",
+
+        featured: false,
+
+        publication: "North Shore News",
+
+        beat: "Arts & Culture",
+
+        categories: ["Arts & Culture"],
+
+        title: "North Van's Griffin Art Projects Celebrates 10 Years of Championing Local Arts Scene",
+
+        date: "2025-06-10",
+
+        image: "",
+
+        summary: "",
+
+        url: "https://www.nsnews.com/local-arts/north-vans-griffin-art-projects-celebrates-10-years-of-championing-local-arts-scene-10818379"
+    },
+
+    {
+        id: 8,
+
+        slug: "literary-conference",
+
+        featured: false,
+
+        publication: "North Shore News",
+
+        beat: "Arts & Culture",
+
+        categories: ["Arts & Culture"],
+
+        title: "Literary Conference Coming to North Vancouver Brings Authors and Publishers Together",
+
+        date: "2025-05-20",
+
+        image: "",
+
+        summary: "",
+
+        url: "https://www.nsnews.com/local-arts/literary-conference-coming-to-north-vancouver-brings-authors-and-publishers-together-10693579"
+    },
+    {
+        id: 9,
+
+        slug: "north-shore-seniors-information",
+
+        featured: false,
+
+        publication: "North Shore News",
+
+        beat: "Communities",
+
+        categories: ["Communities"],
+
+        title: "This One Stop Provides North Shore Seniors with All the Information They Need",
+
+        date: "2025-05-29",
+
+        image: "",
+
+        summary: "",
+
+        url: "https://www.nsnews.com/in-the-community/this-one-stop-provides-north-shore-seniors-with-all-the-information-they-need-10741459"
+    },
+
+    {
+        id: 10,
+
+        slug: "robotics-world-championship",
+
+        featured: false,
+
+        publication: "North Shore News",
+
+        beat: "Education",
+
+        categories: ["Education", "Technology"],
+
+        title: "West Vancouver Robotics Program Scores Well at World Championship",
+
+        date: "2025-07-31",
+
+        image: "",
+
+        summary: "",
+
+        url: "https://www.nsnews.com/local-news/west-vancouver-robotics-program-scores-well-at-world-championship-11163094"
+    },
+
+    {
+        id: 11,
+
+        slug: "public-art-community-centre",
+
+        featured: false,
+
+        publication: "North Shore News",
+
+        beat: "Arts & Culture",
+
+        categories: ["Arts & Culture"],
+
+        title: "Public Art Pieces Add Whimsy to New North Vancouver Community Centre",
+
+        date: "2025-06-12",
+
+        image: "",
+
+        summary: "",
+
+        url: "https://www.nsnews.com/local-arts/public-art-pieces-add-whimsy-to-new-north-vancouver-community-centre-10829924"
+    },
+
+    {
+        id: 12,
+
+        slug: "outdoor-movie-series",
+
+        featured: false,
+
+        publication: "North Shore News",
+
+        beat: "Arts & Culture",
+
+        categories: ["Arts & Culture"],
+
+        title: "North Vancouver Outdoor Movie Series Goes Sci-Fi This Year",
+
+        date: "2025-06-13",
+
+        image: "",
+
+        summary: "",
+
+        url: "https://www.nsnews.com/local-arts/north-vancouver-outdoor-movie-series-goes-sci-fi-this-year-10831865"
+    },
+
+    {
+        id: 13,
+
+        slug: "north-shore-authors-collection",
+
+        featured: false,
+
+        publication: "North Shore News",
+
+        beat: "Arts & Culture",
+
+        categories: ["Arts & Culture"],
+
+        title: "Calling All Writers: Applications Open for North Shore Authors Collection",
+
+        date: "2025-06-06",
+
+        image: "",
+
+        summary: "",
+
+        url: "https://www.nsnews.com/in-the-community/calling-all-writers-applications-open-for-north-shore-authors-collection-10791027"
+    },
+
+    /* ======================================================
+       THE UBYSSEY
+    ====================================================== */
+
+    {
+        id: 14,
+
+        slug: "guangyu-wang",
+
+        featured: false,
+
+        publication: "The Ubyssey",
+
+        beat: "Research",
+
+        categories: ["Research"],
+
+        title: "Dr. Guangyu Wang believes forests are for the people",
+
+        date: "2025-04-01",
+
+        image: "",
+
+        summary: "",
+
+        url: "https://ubyssey.ca/features/guangyu-wang/"
+    },
+
+    {
+        id: 15,
+
+        slug: "eli-puterman",
+
+        featured: false,
+
+        publication: "The Ubyssey",
+
+        beat: "Health",
+
+        categories: ["Health", "Research"],
+
+        title: "Eli Puterman explores avenues to reduce stress — mentally and physically",
+
+        date: "2025-04-15",
+
+        image: "",
+
+        summary: "",
+
+        url: "https://ubyssey.ca/features/eli-puterman/"
+    },
+
+    {
+        id: 16,
+
+        slug: "water-together-documentary",
+
+        featured: false,
+
+        publication: "The Ubyssey",
+
+        beat: "Environment",
+
+        categories: ["Environment & Wildlife"],
+
+        title: "Water, Together is empowering communities to be heroes in their water stories",
+
+        date: "2025-04-20",
+
+        image: "",
+
+        summary: "",
+
+        url: "https://ubyssey.ca/research/water-together-documentary/"
+    },
+
+    /* ======================================================
+       MEDIUM
+    ====================================================== */
+
+    {
+        id: 17,
+
+        slug: "bc-family-doctors-day-medium",
+
+        featured: false,
+
+        publication: "Medium",
+
+        beat: "Health",
+
+        categories: ["Health", "Public Policy"],
+
+        title: "May 19: B.C. Family Doctors Day — Reforms and Initiatives Bring Hope, but Challenges Remain",
+
+        date: "2025-05-19",
+
+        image: "",
+
+        summary: "",
+
+        url: "https://medium.com/@shobanawillshine/may-19-b-c-family-doctors-day-reforms-and-initiatives-bring-hope-but-challenges-remain-4065675e4b64"
+    },
 {
-    featured: true,
+    id: 18,
+
+    slug: "india-solar-milestones",
+
+    featured: false,
 
     publication: "Medium",
 
-    date: "May 2025",
+    beat: "Environment",
 
-    title:
-    "B.C. Family Doctors Day: Reforms and Initiatives Bring Hope, But Challenges Remain",
+    categories: ["Environment", "Energy", "Climate"],
 
-    description:
-    "A solutions journalism investigation into British Columbia's primary care crisis, exploring physician retention, healthcare access, and equity challenges through interviews with healthcare professionals and policy voices.",
+    title: "India's Solar Milestones and Market Defences: Will the Bright Spell Continue?",
 
-    image:
-    "assets/images/doctors.jpg",
+    date: "2025-06-01",
 
-    tags:
-    [
-        "Health",
-        "Policy",
-        "Solutions Journalism"
-    ],
+    image: "",
 
-    url:
-    "https://medium.com/@shobanawillshine/may-19-b-c-family-doctors-day-reforms-and-initiatives-bring-hope-but-challenges-remain-4065675e4b64"
+    summary: "",
+
+    url: "https://medium.com/@shobanawillshine/indias-solar-milestones-and-market-defences-will-the-bright-spell-continue-1b63d746503e"
 },
 
-
-
-
 {
-    featured: true,
+    id: 19,
+
+    slug: "stanley-park-tree-removal",
+
+    featured: false,
 
     publication: "Medium",
 
-    date: "2025",
+    beat: "Environment",
 
-    title:
-    "Vancouver Faces Pushback on Accelerated Stanley Park Tree Removal",
+    categories: ["Environment", "Communities"],
 
-    description:
-    "Field reporting on the Stanley Park tree removal controversy, examining environmental concerns, public debate, and the relationship between urban policy and community voices.",
+    title: "Vancouver Faces Push Back on Accelerated Stanley Park Tree Removal",
 
-    image:
-    "assets/images/stanley-park.jpg",
+    date: "2025-06-02",
 
-    tags:
-    [
-        "Environment",
-        "Community",
-        "Field Reporting"
-    ],
+    image: "",
 
-    url:
-    "https://medium.com/@shobanawillshine/vancouver-faces-push-back-on-accelerated-stanley-park-tree-removal-2fd17026eee7"
+    summary: "",
+
+    url: "https://medium.com/@shobanawillshine/vancouver-faces-push-back-on-accelerated-stanley-park-tree-removal-2fd17026eee7"
 },
 
-
-
-
 {
-    featured: true,
+    id: 20,
 
-    publication: "North Shore News",
+    slug: "from-ground-zero-review",
 
-    date: "Summer 2025",
+    featured: false,
 
-    title:
-    "North Vancouver Woman Earns Award for Her Courage Advocating for People With Disabilities",
+    publication: "Medium",
 
-    description:
-    "A community profile highlighting Louisa Bridgman's advocacy journey and the accessibility challenges experienced by people with disabilities.",
+    beat: "Arts & Culture",
 
-    image:
-    "assets/images/disability.jpg",
+    categories: ["Arts & Culture", "Film"],
 
-    tags:
-    [
-        "Community",
-        "Profile",
-        "Accessibility"
-    ],
+    title: "Shortlisted Entry for 97th Academy Awards: 'From Ground Zero' — A Masterpiece That Moves Hearts and Minds",
 
-    url:
-    "https://www.nsnews.com/local-news/north-vancouver-woman-earns-award-for-her-courage-advocating-for-people-with-disabilites-10769264"
+    date: "2025-06-03",
+
+    image: "",
+
+    summary: "",
+
+    url: "https://medium.com/@shobanawillshine/shortlisted-entry-for-97th-academy-awards-from-ground-zero-a-masterpiece-that-moves-hearts-and-d82a1ba94b13"
 },
 
-
-
-
-/* ===================================================
-   ADDITIONAL PUBLISHED WORK
-
-   Add new articles below.
-=================================================== */
-
-
-
 {
-    featured:false,
+    id: 21,
 
-    publication:"North Shore News",
+    slug: "arctic-geopolitics",
 
-    date:"Summer 2025",
+    featured: false,
 
-    title:
-    "North Vancouver's Belle Isle Park Gets a Major Upgrade",
+    publication: "Medium",
 
-    description:
-    "Community reporting from North Vancouver.",
+    beat: "Public Policy",
 
-    image:"",
+    categories: ["Public Policy", "Climate", "International Affairs"],
 
-    tags:
-    [
-        "Community"
-    ],
+    title: "A Tangle of Geopolitics, Geo-economics and Climate Change: The Arctic Region",
 
-    url:
-    "https://www.nsnews.com/in-the-community/north-vancouvers-belle-isle-park-gets-a-major-upgrade-10877139"
+    date: "2025-06-04",
+
+    image: "",
+
+    summary: "",
+
+    url: "https://medium.com/@shobanawillshine/a-tangle-of-geo-politics-geo-economics-and-climate-change-arctic-region-07f5efc5a119"
 },
 
-
-
-
 {
-    featured:false,
+    id: 22,
 
-    publication:"North Shore News",
+    slug: "us-immigration-election-2024",
 
-    date:"Summer 2025",
+    featured: false,
 
-    title:
-    "North Vancouver Student's Cancer Detection App Finalist in Apple Developer Challenge",
+    publication: "Medium",
 
-    description:
-    "Reporting on innovation and student achievement.",
+    beat: "Public Policy",
 
-    image:"",
+    categories: ["Public Policy", "Politics"],
 
-    tags:
-    [
-        "Technology",
-        "Education"
-    ],
+    title: "U.S. Immigration and Elections 2024: A Closer Look",
 
-    url:
-    "https://www.nsnews.com/local-news/north-vancouver-students-cancer-detection-app-asasfagfasf-finalist-in-apple-developer-challenge-10885954"
+    date: "2025-06-05",
+
+    image: "",
+
+    summary: "",
+
+    url: "https://medium.com/@shobanawillshine/us-immigration-and-elections-2024-a-closer-look-8017a71b0664"
 },
 
-
-
-
 {
-    featured:false,
+    id: 23,
 
-    publication:"North Shore News",
+    slug: "akbar-statecraft",
 
-    date:"Summer 2025",
+    featured: false,
 
-    title:
-    "North Vancouver Camp Aims to Help Girls Break Into the Engineering World",
+    publication: "Medium",
 
-    description:
-    "Community reporting about STEM education opportunities.",
+    beat: "History",
 
-    image:"",
+    categories: ["History"],
 
-    tags:
-    [
-        "Education",
-        "Community"
-    ],
+    title: "Mughal Emperor Akbar: The Boy King Who Mastered the Game of Statecraft and Diplomacy",
 
-    url:
-    "https://www.nsnews.com/in-the-community/north-vancouver-camp-aims-to-help-girls-break-into-the-engineering-world-10727412"
+    date: "2025-06-06",
+
+    image: "",
+
+    summary: "",
+
+    url: "https://medium.com/@shobanawillshine/mughal-emperor-akbar-the-boy-king-who-mastered-the-game-of-statecraft-and-diplomacy-c18adb3e67cc"
 },
 
-
-
-
 {
-    featured:false,
+    id: 24,
 
-    publication:"The Ubyssey",
+    slug: "one-planet-for-all",
 
-    date:"2024–2025",
+    featured: false,
 
-    title:
-    "Water, Together: Empowering Communities to Be Heroes in Their Water Stories",
+    publication: "Medium",
 
-    description:
-    "A documentary reporting project exploring community relationships with water.",
+    beat: "Environment",
 
-    image:"",
+    categories: ["Environment", "Climate"],
 
-    tags:
-    [
-        "Documentary",
-        "Environment"
-    ],
+    title: "One Planet for All",
 
-    url:
-    "https://ubyssey.ca/research/water-together-documentary/"
+    date: "2025-06-07",
+
+    image: "",
+
+    summary: "",
+
+    url: "https://medium.com/@shobanawillshine/one-planet-for-all-70c2b70e5876"
 },
-
-
-
-
-{
-    featured:false,
-
-    publication:"The Ubyssey",
-
-    date:"2024–2025",
-
-    title:
-    "Dr. Guangyu Wang Believes Forests Are for the People",
-
-    description:
-    "A profile exploring research, forests, and public engagement.",
-
-    image:"",
-
-    tags:
-    [
-        "Environment",
-        "Research"
-    ],
-
-    url:
-    "https://ubyssey.ca/authors/shobana-shanmugasamy/articles/#results"
-},
-
-
-
-
-{
-    featured:false,
-
-    publication:"The Ubyssey",
-
-    date:"2024–2025",
-
-    title:
-    "Eli Puterman Explores Avenues to Reduce Stress — Mentally and Physically",
-
-    description:
-    "A profile on research and wellbeing.",
-
-    image:"",
-
-    tags:
-    [
-        "Health",
-        "Research"
-    ],
-
-    url:
-    "https://ubyssey.ca/authors/shobana-shanmugasamy/articles/#results"
-}
-
-
-
 
 ];
+
+
+
+/* ======================================================
+   SORT
+====================================================== */
+
+articles.sort((a, b) => new Date(b.date) - new Date(a.date));
+
+
+
+/* ======================================================
+   DERIVED COLLECTIONS
+====================================================== */
+
+const featuredArticles = articles.filter(article => article.featured);
+
+const archiveArticles = articles.filter(article => !article.featured);

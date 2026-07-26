@@ -1,248 +1,351 @@
-/*
-=====================================================
- Shobana Shanmugasamy Portfolio
+/* ==========================================================
+   MAIN.JS
+   Portfolio of Shobana Shanmugasamy
+========================================================== */
 
- Main JavaScript
+"use strict";
 
- Version 1 Editorial Portfolio
+/* ==========================================================
+   INITIALIZATION
+========================================================== */
 
- Reads data from:
- data/articles.js
+document.addEventListener("DOMContentLoaded", initialize);
 
- Generates:
- - Featured Reporting Cards
- - Published Work Archive
+function initialize() {
 
-=====================================================
-*/
+    renderFeaturedArticles();
 
+    renderArchiveArticles();
 
+    initializeFilters();
 
-document.addEventListener(
-    "DOMContentLoaded",
-    function(){
+    initializeSmoothScrolling();
 
-
-
-/* ===================================================
-   FEATURED STORIES
-=================================================== */
-
-
-const featuredContainer =
-document.getElementById("featured-grid");
-
-
-
-const featuredArticles =
-articles.filter(
-    article => article.featured === true
-);
-
-
-
-function createImage(image,title){
-
-
-    if(image && image.trim() !== ""){
-
-
-        return `
-        <img
-        src="${image}"
-        alt="${title}"
-        class="article-image">
-        `;
-
-
-    }
-
-
-    return `
-
-    <div class="feature-image">
-
-        Image coming soon
-
-    </div>
-
-    `;
+    initializeActiveNavigation();
 
 }
 
 
 
 
-featuredArticles.forEach(article => {
+
+/* ==========================================================
+   HELPERS
+========================================================== */
+
+function formatDate(dateString) {
+
+    if (!dateString) return "";
+
+    const date = new Date(dateString);
+
+    return date.toLocaleDateString("en-CA", {
+
+        year: "numeric",
+
+        month: "short",
+
+        day: "numeric"
+
+    });
+
+}
 
 
-    const card =
-    document.createElement("article");
-
-
-    card.className =
-    "feature-card";
 
 
 
-    card.innerHTML = `
+/* ==========================================================
+   FEATURED REPORTING
+========================================================== */
 
+function renderFeaturedArticles() {
 
-    <a href="${article.url}" target="_blank">
+    const container = document.getElementById("featured-grid");
 
+    if (!container) return;
 
-        ${createImage(
-            article.image,
-            article.title
-        )}
+    container.innerHTML = "";
 
+    featuredArticles.forEach(article => {
 
-        <div class="feature-content">
+        const card = document.createElement("article");
 
+        card.className = "featured-card";
 
-            <div class="article-meta">
+        card.innerHTML = `
 
-                <span>
-                ${article.publication}
-                </span>
+            <img
+                class="featured-image"
+                src="${article.image}"
+                alt="${article.title}"
+                loading="lazy">
 
+            <div class="featured-content">
 
-                <span>
-                ${article.date}
-                </span>
+                <div class="featured-meta">
 
+                    <span>${article.publication}</span>
+
+                    <span>${formatDate(article.date)}</span>
+
+                </div>
+
+                <h3 class="featured-title">
+
+                    ${article.title}
+
+                </h3>
+
+                <p class="featured-summary">
+
+                    ${article.summary}
+
+                </p>
+
+                <a
+                    class="featured-link"
+                    href="${article.url}"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    Read Story →
+
+                </a>
 
             </div>
 
+        `;
 
+        container.appendChild(card);
 
-            <h3 class="feature-title">
+    });
 
-            ${article.title}
-
-            </h3>
-
-
-
-            <p class="feature-description">
-
-            ${article.description}
-
-            </p>
+}
 
 
 
-            <div class="tags">
 
 
-            ${
-                article.tags.map(
-                    tag =>
-                    `<span class="tag">
-                    ${tag}
-                    </span>`
-                ).join("")
+/* ==========================================================
+   PUBLISHED WORK
+========================================================== */
+
+function renderArchiveArticles(data = archiveArticles) {
+
+    const container = document.getElementById("article-list");
+
+    if (!container) return;
+
+    container.innerHTML = "";
+
+    data.forEach(article => {
+
+        const row = document.createElement("article");
+
+        row.className = "article-row";
+
+        row.innerHTML = `
+
+            <div class="article-publication">
+
+                ${article.publication}
+
+            </div>
+
+            <div class="article-content">
+
+                <a
+                    class="article-title"
+                    href="${article.url}"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    ${article.title}
+
+                </a>
+
+                <div class="article-beat">
+
+                    ${article.beat}
+
+                </div>
+
+            </div>
+
+            <div class="article-date">
+
+                ${formatDate(article.date)}
+
+            </div>
+
+        `;
+
+        container.appendChild(row);
+
+    });
+
+}
+/* ==========================================================
+   PUBLICATION FILTERS
+========================================================== */
+
+function initializeFilters() {
+
+    const buttons = document.querySelectorAll(".filter-button");
+
+    if (!buttons.length) return;
+
+    buttons.forEach(button => {
+
+        button.addEventListener("click", () => {
+
+            buttons.forEach(btn => {
+
+                btn.classList.remove("active");
+                btn.setAttribute("aria-pressed", "false");
+
+            });
+
+            button.classList.add("active");
+            button.setAttribute("aria-pressed", "true");
+
+            const publication = button.dataset.filter;
+
+            if (publication === "all") {
+
+                renderArchiveArticles(archiveArticles);
+                return;
+
             }
 
+            const filtered = archiveArticles.filter(article =>
+                article.publication === publication
+            );
 
-            </div>
+            renderArchiveArticles(filtered);
 
+        });
 
-        </div>
+    });
 
+}
 
-    </a>
 
 
-    `;
 
 
+/* ==========================================================
+   SMOOTH SCROLLING
+========================================================== */
 
-    featuredContainer.appendChild(card);
+function initializeSmoothScrolling() {
 
+    document
+        .querySelectorAll('a[href^="#"]')
+        .forEach(link => {
 
-});
+            link.addEventListener("click", function (event) {
 
+                const targetId = this.getAttribute("href");
 
+                if (targetId === "#") return;
 
+                const target = document.querySelector(targetId);
 
+                if (!target) return;
 
+                event.preventDefault();
 
+                target.scrollIntoView({
 
-/* ===================================================
-   ARTICLE ARCHIVE
-=================================================== */
+                    behavior: "smooth",
+                    block: "start"
 
+                });
 
-const articleContainer =
-document.getElementById("article-list");
+            });
 
+        });
 
+}
 
-articles.forEach(article => {
 
 
 
-const row =
-document.createElement("a");
 
+/* ==========================================================
+   ACTIVE NAVIGATION
+========================================================== */
 
+function initializeActiveNavigation() {
 
-row.className =
-"article-row";
+    const sections = document.querySelectorAll("main section[id]");
 
+    const navLinks = document.querySelectorAll(".nav-menu a");
 
+    if (!sections.length || !navLinks.length) return;
 
-row.href =
-article.url;
+    const observer = new IntersectionObserver(
 
+        entries => {
 
+            entries.forEach(entry => {
 
-row.target =
-"_blank";
+                if (!entry.isIntersecting) return;
 
+                const id = entry.target.id;
 
+                navLinks.forEach(link => {
 
-row.innerHTML = `
+                    link.classList.remove("active");
 
+                    if (link.getAttribute("href") === `#${id}`) {
 
-<div class="article-publication">
+                        link.classList.add("active");
 
-${article.publication}
+                    }
 
-</div>
+                });
 
+            });
 
+        },
 
-<div class="article-title">
+        {
 
-${article.title}
+            rootMargin: "-120px 0px -50% 0px",
+            threshold: 0.2
 
-</div>
+        }
 
+    );
 
+    sections.forEach(section => observer.observe(section));
 
-<div class="article-date">
+}
 
-${article.date}
 
-</div>
 
 
-`;
 
+/* ==========================================================
+   OPTIONAL HELPERS
+========================================================== */
 
+function scrollToTop() {
 
-articleContainer.appendChild(row);
+    window.scrollTo({
 
+        top: 0,
+        behavior: "smooth"
 
+    });
 
-});
+}
 
+function openExternal(url) {
 
+    window.open(url, "_blank", "noopener,noreferrer");
 
-
-
-    }
-
-);
+}
